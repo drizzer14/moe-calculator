@@ -170,6 +170,38 @@ def _read_text(path):
         return None
 
 
+# Player-facing docs must say mods\x.x.x.x\ (wgmods.net moderation), never a concrete folder.
+_CONCRETE_MODS_DIR_RE = re.compile(r"mods[\\/]\d+\.\d+\.\d+\.\d+[\\/]")
+_PLAYER_DOCS = ("README.md", "INSTALL.md", "dist/INSTALL.txt")
+
+
+def _scan_concrete_mods_dirs():
+    """(rel, lineno, text) for each concrete mods/<4-part version>/ in the player docs
+    (installer/readme*.txt included), skipping release-history/changelog sections."""
+    rels = list(_PLAYER_DOCS)
+    idir = os.path.join(ROOT, "installer")
+    if os.path.isdir(idir):
+        rels += ["installer/" + n for n in sorted(os.listdir(idir))
+                 if n.startswith("readme") and n.endswith(".txt")]
+    rows = []
+    for rel in rels:
+        text = _read_text(os.path.join(ROOT, rel.replace("/", os.sep)))
+        if text is None:
+            continue
+        skip_level = None
+        for lineno, line in enumerate(text.splitlines(), 1):
+            m = _ANY_HEADING_RE.match(line)
+            if m:
+                level = len(m.group(1))
+                if skip_level is not None and level <= skip_level:
+                    skip_level = None
+                if skip_level is None and _RELEASE_HEADING_RE.match(line):
+                    skip_level = level
+            if skip_level is None and _CONCRETE_MODS_DIR_RE.search(line):
+                rows.append((rel, lineno, line.strip()))
+    return rows
+
+
 def _iter_doc_files():
     claude_md = os.path.join(ROOT, "CLAUDE.md")
     if os.path.isfile(claude_md):
@@ -371,6 +403,13 @@ def main():
     if not found_any:
         print("WARNING: no version references matched any pattern -- "
               "check_version.py may be stale.")
+        return 1
+
+    concrete = _scan_concrete_mods_dirs()
+    if concrete:
+        print("Concrete mods\\<version>\\ folder in a player doc -- use mods\\x.x.x.x\\:")
+        for rel, lineno, line in concrete:
+            print("  %s:%d  %s" % (rel, lineno, line))
         return 1
 
     stale_docs = _scan_stale_docs()

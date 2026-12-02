@@ -22,8 +22,8 @@ this skill is the concrete file list and command set. **Two Pythons:** package w
 | `INSTALL.md` | `MoECalculator-Setup-X.Y.Z.exe`, `…_X.Y.Z.wotmod` |
 | `dist/INSTALL.txt` | prose `version X.Y.Z` (gitignored build output; checked when present) |
 
-_`X.Y.Z` is illustrative — the live canonical value is in `src/meta.xml` (currently 10.0.0,
-client target EU 2.4.2.0)._
+_`X.Y.Z` is illustrative — the live canonical value is in `src/meta.xml` (currently 11.0.0,
+client target EU 2.4.2.1)._
 
 - `README.md` uses `<version>` placeholders (no hard-coded number). `adapter/moe_wgapi.py`'s
   `_AGENT` string carries the project URL (no version number — nothing cosmetic to bump there).
@@ -99,9 +99,12 @@ before every release** (it is part of the gate, alongside `check_version.py`), a
 
 ## Release state
 
-**v10.0.0 is staged, not yet published** (local commit; EU 2.4.2.0, major bump per convention;
-zero engine-seam divergence in the static pass; bundled modmenu 2.1.04 -> 2.1.06; statically
-re-verified on 2.4.2.0, live confirm owed).
+**v11.0.0 is staged, not yet tagged or published** (local commit; EU 2.4.2.1, major bump per
+convention; zero engine-seam divergence in the static pass; vendors unchanged; statically
+re-verified on 2.4.2.1, live confirm owed). Player docs now say `mods\x.x.x.x\` (never a concrete
+version folder) per the wgmods.net moderation request; `build/check_version.py` guards it.
+
+**v10.0.0** (EU 2.4.2.0; bundled modmenu 2.1.04 -> 2.1.06) precedes it.
 
 **v9.0.0 is the current published Latest** (published 2026-10-31). It retargets the mod to WoT client
 **EU 2.4.1.1** (up from 2.4.1.0; major bump per convention). Zero engine-seam divergence (static

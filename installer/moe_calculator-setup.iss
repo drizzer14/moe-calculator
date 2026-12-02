@@ -3,7 +3,7 @@
 ; What it does, one double-click:
 ;   1. Detects the World of Tanks install folder (registry + common paths), lets
 ;      the user confirm/override it, and validates it (version.xml present).
-;   2. Resolves the client version (e.g. 2.3.0.1) and targets mods\<version>\.
+;   2. Resolves the client version (e.g. 2.3.0.1) and targets mods\x.x.x.x\.
 ;   3. Installs the bundled dependencies unless a same-or-newer copy is already
 ;      present (recursive check; older copies are replaced):
 ;      OpenWG GameFace (required) and Aslain ModMenu (provides the in-game settings
@@ -15,8 +15,8 @@
 ;         .wotmod already built into ..\dist by build\build_wotmod.py).
 
 #define ModId         "com.14th_ua.moe_calculator"
-#define ModVersion    "10.0.0"
-#define ModWotmod     "com.14th_ua.moe_calculator_10.0.0.wotmod"
+#define ModVersion    "11.0.0"
+#define ModWotmod     "com.14th_ua.moe_calculator_11.0.0.wotmod"
 #define OpenWgWotmod   "net.openwg.gameface_1.2.2.wotmod"
 #define MsaWotmod      "aslain.modmenu_2.1.06.wotmod"
 #define ModsListWotmod "me.poliroid.modslistapi_1.8.0.wotmod"

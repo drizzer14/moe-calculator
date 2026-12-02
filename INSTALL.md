@@ -33,7 +33,7 @@ It uses the game's own mark art.
 
 | Requirement | Detail |
 |-------------|--------|
-| **Game** | World of Tanks **Wargaming EU / NA / Asia** client, version **2.4.2.0**. Built for this version. |
+| **Game** | World of Tanks **Wargaming EU / NA / Asia** client, version **2.4.2.1**. Built for this version. |
 | **Dependency** | **OpenWG GameFace** (required). The installer sets this up for you; for a manual install you add it yourself. |
 | **Optional** | **Aslain ModMenu** — adds the in-game settings panel: the Garage and Battle widgets on/off, the centre-screen progress bar (its mode, orientation, and position), and the Garage widget's position, with a live preview image of both widgets. The installer adds it if missing; without it the mod still runs with both widgets enabled and the progress bar off. |
 
@@ -42,13 +42,13 @@ It uses the game's own mark art.
 ## Install with the installer (recommended)
 
 1. Close World of Tanks completely (exit the Game Center launcher too).
-2. Run **`MoECalculator-Setup-10.0.0.exe`**.
+2. Run **`MoECalculator-Setup-11.0.0.exe`**.
 3. Confirm your World of Tanks folder when the installer shows it — the folder that
    contains `version.xml`. The installer detects it automatically in most cases.
 4. If a newer version is available on GitHub, the installer offers to download and run the
    latest installer for you — accept to always get the newest build.
 5. The installer adds OpenWG GameFace (and Aslain ModMenu, for the settings panel) when
-   your client doesn't already have them, then installs the mod into `mods\<version>\`.
+   your client doesn't already have them, then installs the mod into `mods\x.x.x.x\` (where x.x.x.x is your installed game version).
 6. Start the game and go to the Garage.
 
 To remove the mod later, use its entry in Windows **Apps & features**, or re-run the
@@ -59,25 +59,26 @@ installer. OpenWG GameFace and Aslain ModMenu stay in place for other mods that 
 ## Manual install
 
 1. Get **OpenWG GameFace** from the official WG mod portal (**wgmods.net**) or the OpenWG
-   project's GitLab releases, and install its `.wotmod` into your game's `mods\<version>\`
+   project's GitLab releases, and install its `.wotmod` into your game's `mods\x.x.x.x\`
    folder. If you already run other GameFace mods you likely have it.
 2. Open your World of Tanks folder and the version-matched mods folder inside it:
 
    ```
-   <World of Tanks>\mods\2.4.2.0\
+   <World of Tanks>\mods\x.x.x.x\
    ```
 
-   The folder name matches your installed client version. After a game update the version
-   changes and you move the mod into the new version folder.
+   where x.x.x.x is your installed game version (shown in the launcher / game client),
+   e.g. 2.4.2.1. After a game update the version changes and you move the mod into the new
+   version folder.
 
-3. Copy **`com.14th_ua.moe_calculator_10.0.0.wotmod`** into that folder.
+3. Copy **`com.14th_ua.moe_calculator_11.0.0.wotmod`** into that folder.
 4. Delete any older version of this mod from the same folder first.
 5. *(Optional)* Add **Aslain ModMenu** (`aslain.modmenu`) into the same folder to
    get the in-game settings panel. Without it the mod runs with both widgets enabled.
 6. Fully restart the game client: exit completely and relaunch.
 
-The `mods\2.4.2.0\` folder then holds the OpenWG GameFace `.wotmod`,
-`com.14th_ua.moe_calculator_10.0.0.wotmod`, and (optionally) the Aslain ModMenu `.wotmod`.
+The `mods\x.x.x.x\` folder then holds the OpenWG GameFace `.wotmod`,
+`com.14th_ua.moe_calculator_11.0.0.wotmod`, and (optionally) the Aslain ModMenu `.wotmod`.
 
 ---
 
@@ -148,16 +149,15 @@ Changes apply immediately.
 ## Troubleshooting
 
 **The bar / overlay doesn't show up.**
-- Confirm OpenWG GameFace is installed in the same `mods\<version>\` folder.
-- Confirm the `.wotmod` is in the folder matching your client version (for example
-  `mods\2.4.2.0\`).
-- Check that no loose copy of the mod sits under `res_mods\<version>\scripts\client\`, which
-  would override the packaged mod. Keep only the `.wotmod` in `mods\<version>\`.
+- Confirm OpenWG GameFace is installed in the same `mods\x.x.x.x\` folder.
+- Confirm the `.wotmod` is in the folder matching your client version (`mods\x.x.x.x\`).
+- Check that no loose copy of the mod sits under `res_mods\x.x.x.x\scripts\client\`, which
+  would override the packaged mod. Keep only the `.wotmod` in `mods\x.x.x.x\`.
 - Fully restart the client after installing.
 
 **A game update stopped it from working.**
-- Game updates change the version folder. Move the `.wotmod` from the old `mods\<old-version>\`
-  into the new `mods\<new-version>\`. A new client version may also need a rebuilt mod — check
+- Game updates change the version folder. Move the `.wotmod` from the old
+  version's folder into the new one (`mods\x.x.x.x\`). A new client version may also need a rebuilt mod — check
   for an updated release.
 
 **Special / event hangars.**
@@ -168,8 +168,8 @@ Changes apply immediately.
 ## Uninstalling
 
 Remove the mod through its Windows **Apps & features** entry, or delete
-`com.14th_ua.moe_calculator_10.0.0.wotmod` from `mods\<version>\`, then restart the client.
+`com.14th_ua.moe_calculator_11.0.0.wotmod` from `mods\x.x.x.x\`, then restart the client.
 
 ---
 
-*Mod by 14th_ua. Built for WoT 2.4.2.0.*
+*Mod by 14th_ua. Built for WoT 2.4.2.1.*
