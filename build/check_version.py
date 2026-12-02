@@ -173,29 +173,38 @@ def _read_text(path):
 # Player-facing docs must say mods\x.x.x.x\ (wgmods.net moderation), never a concrete folder.
 _CONCRETE_MODS_DIR_RE = re.compile(r"mods[\\/]\d+\.\d+\.\d+\.\d+[\\/]")
 _PLAYER_DOCS = ("README.md", "INSTALL.md", "dist/INSTALL.txt")
+# Exempt only a section whose heading is exactly a release-history title.
+_HISTORY_HEADING_RE = re.compile(
+    r"^(#{1,6})\s+(?:release notes|changelog|history|version history)(?:\s*\(.*\))?\s*#*\s*$",
+    re.IGNORECASE)
 
 
-def _scan_concrete_mods_dirs():
+def _scan_concrete_mods_dirs(root=None):
     """(rel, lineno, text) for each concrete mods/<4-part version>/ in the player docs
-    (installer/readme*.txt included), skipping release-history/changelog sections."""
+    under `root` (installer/readme*.txt included), skipping release-history sections;
+    headings inside ``` fences are ignored."""
+    root = root or ROOT
     rels = list(_PLAYER_DOCS)
-    idir = os.path.join(ROOT, "installer")
+    idir = os.path.join(root, "installer")
     if os.path.isdir(idir):
         rels += ["installer/" + n for n in sorted(os.listdir(idir))
                  if n.startswith("readme") and n.endswith(".txt")]
     rows = []
     for rel in rels:
-        text = _read_text(os.path.join(ROOT, rel.replace("/", os.sep)))
+        text = _read_text(os.path.join(root, rel.replace("/", os.sep)))
         if text is None:
             continue
         skip_level = None
+        fenced = False
         for lineno, line in enumerate(text.splitlines(), 1):
-            m = _ANY_HEADING_RE.match(line)
+            if line.lstrip().startswith("```"):
+                fenced = not fenced
+            m = None if fenced else _ANY_HEADING_RE.match(line)
             if m:
                 level = len(m.group(1))
                 if skip_level is not None and level <= skip_level:
                     skip_level = None
-                if skip_level is None and _RELEASE_HEADING_RE.match(line):
+                if skip_level is None and _HISTORY_HEADING_RE.match(line):
                     skip_level = level
             if skip_level is None and _CONCRETE_MODS_DIR_RE.search(line):
                 rows.append((rel, lineno, line.strip()))

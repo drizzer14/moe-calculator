@@ -104,9 +104,10 @@ convention; zero engine-seam divergence in the static pass; vendors unchanged; s
 re-verified on 2.4.2.1, live confirm owed). Player docs now say `mods\x.x.x.x\` (never a concrete
 version folder) per the wgmods.net moderation request; `build/check_version.py` guards it.
 
-**v10.0.0** (EU 2.4.2.0; bundled modmenu 2.1.04 -> 2.1.06) precedes it.
+**v10.0.0 is the current published Latest** (published 2026-11-25; EU 2.4.2.0; bundled modmenu
+2.1.04 -> 2.1.06).
 
-**v9.0.0 is the current published Latest** (published 2026-10-31). It retargets the mod to WoT client
+**v9.0.0** is the previous release (published 2026-10-31). It retargets the mod to WoT client
 **EU 2.4.1.1** (up from 2.4.1.0; major bump per convention). Zero engine-seam divergence (static
 pass); vendors unchanged (gameface 1.2.2 / modmenu 2.1.04 / modslist 1.8.0). `SETTINGS_VERSION`
 unchanged at **31**. Statically re-verified on 2.4.1.1; not live-confirmed on 2.4.1.1.

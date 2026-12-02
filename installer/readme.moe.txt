@@ -56,7 +56,9 @@ INSTALL  (2 steps)
     2) Fully restart the game client (exit and relaunch).
 
     where x.x.x.x is your installed game version (shown in the
-    launcher / game client), e.g. 2.4.2.1
+    launcher / game client), e.g. 2.4.2.1. If the folder in the
+    archive differs from yours, move the .wotmod files into your
+    own mods\x.x.x.x\ folder.
 
 DEPENDENCIES
     OpenWG GameFace is REQUIRED - the widget will not appear without
@@ -127,7 +129,8 @@ UNINSTALL
     2) Повністю перезапустіть клієнт гри (вихід і повторний запуск).
 
     де x.x.x.x - встановлена версія гри (відображається в
-    лаунчері / клієнті гри), напр. 2.4.2.1
+    лаунчері / клієнті гри), напр. 2.4.2.1. Якщо тека в архіві інша -
+    перемістіть файли .wotmod у свою теку mods\x.x.x.x\.
 
 ЗАЛЕЖНОСТІ
     OpenWG GameFace ОБОВ'ЯЗКОВИЙ - без нього віджет не з'явиться.
