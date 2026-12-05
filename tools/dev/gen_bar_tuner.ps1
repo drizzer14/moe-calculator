@@ -39,7 +39,7 @@
 param(
   [string]$Out = "TASKS/refs/in-battle-bar-tuner.html",
   [string]$Backdrop,
-  [string]$GameDir = "D:/Games/World_of_Tanks_EU",
+  [string]$GameDir = "C:/Games/World_of_Tanks_EU",
   [switch]$ExtractIcons,
   [switch]$SelfCheck,
   [switch]$EmitCss,

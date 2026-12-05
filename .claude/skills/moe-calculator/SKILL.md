@@ -73,12 +73,12 @@ Deploy yourself — never ask the user to run these (run the commands directly v
 
 | Task | Command |
 |---|---|
-| Package + deploy | `C:\Python27\python.exe build\deploy_wotmod.py "D:/Games/World_of_Tanks_EU" 2.4.2.1` (reads `deploy.local.json` if no args) |
-| Garage hot-reload | `<py3> tools\dev\sync_gameface.py "D:/Games/World_of_Tanks_EU" 2.4.2.1` (front-end only; **battle window can't hot-reload**) |
+| Package + deploy | `C:\Python27\python.exe build\deploy_wotmod.py "C:/Games/World_of_Tanks_EU" 2.4.2.1` (reads `deploy.local.json` if no args) |
+| Garage hot-reload | `<py3> tools\dev\sync_gameface.py "C:/Games/World_of_Tanks_EU" 2.4.2.1` (front-end only; **battle window can't hot-reload**) |
 | Tests | `<py3> -m pytest -q` |
 | Live REPL | harness-owned `repl_client.py` (see `wotmod:debug-repl`) — needs `com.wotmod_harness.debug_repl` on TCP **:2223** |
 
-- WoT install: `D:/Games/World_of_Tanks_EU`. Decompiled client source: `C:\Users\Dmytro Vasylkivskyi\wot-src-eu\sources\res\scripts\client\`.
+- WoT install: `C:/Games/World_of_Tanks_EU`. Decompiled client source: `C:\Users\Dmytro Vasylkivskyi\wot-src-eu\sources\res\scripts\client\`.
 - Sibling repo with portable code (garage widget's DOM Ctrl+drag, `installDrag`):
   `C:\Users\Dmytro Vasylkivskyi\wgmod-research-progress`. The in-battle bars' Ctrl+drag is a
   separate, Python-owned absolute-placement design (no DOM drag, no JS delta) — see `moe-battle`.

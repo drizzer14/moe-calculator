@@ -2,7 +2,7 @@
   gen_overlay_tuner.ps1 -- PowerShell (pwsh 7+ / Windows PowerShell 5.1). Run from the repo root:
 
       pwsh tools\dev\gen_overlay_tuner.ps1 [-Out TASKS/refs/in-battle-overlay-tuner.html]
-                                            [-GameDir D:/Games/World_of_Tanks_EU] [-ExtractIcons]
+                                            [-GameDir C:/Games/World_of_Tanks_EU] [-ExtractIcons]
 
   REBUILD (2026-08-12): the previous version of this script hardcoded a stale, now-deleted
   session scratchpad path at line 1 ($dir) -- it could not run at all, let alone regenerate a
@@ -27,7 +27,7 @@
 #>
 param(
   [string]$Out = "TASKS/refs/in-battle-overlay-tuner.html",
-  [string]$GameDir = "D:/Games/World_of_Tanks_EU",
+  [string]$GameDir = "C:/Games/World_of_Tanks_EU",
   [switch]$ExtractIcons
 )
 $ErrorActionPreference = "Stop"

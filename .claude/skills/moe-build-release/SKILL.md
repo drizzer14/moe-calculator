@@ -77,7 +77,7 @@ before every release** (it is part of the gate, alongside `check_version.py`), a
 
 ## Hot-reload (the split that bites)
 
-- **Garage widget hot-reloads:** `<py3> tools\dev\sync_gameface.py "D:/Games/World_of_Tanks_EU" <client ver>`
+- **Garage widget hot-reloads:** `<py3> tools\dev\sync_gameface.py "C:/Games/World_of_Tanks_EU" <client ver>`
   copies only the Gameface JS/CSS/assets into `res_mods`, then toggle Tech-Tree↔Garage to re-inject. No relaunch.
 - **The in-battle registered WINDOW does NOT hot-reload** — its resources pin at client launch;
   reopen and `Window.reload()` both serve the launch-time cached document. **Every CSS/JS tweak to
