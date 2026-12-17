@@ -96,7 +96,7 @@ Garage bar still does.
 
 | Requirement | Detail |
 |-------------|--------|
-| **Game** | World of Tanks **2.4.2.1** (Wargaming EU / NA / Asia client). Built for this version. |
+| **Game** | World of Tanks **2.4.2.2** (Wargaming EU / NA / Asia client). Built for this version. |
 | **Required** | **OpenWG GameFace** 1.2.2+ — install it first, or the widget will not appear. From [wgmods.net](https://wgmods.net) or [gitlab.com/openwg/wot.gameface](https://gitlab.com/openwg/wot.gameface). |
 
 ## Download & install
@@ -105,7 +105,7 @@ Garage bar still does.
 **`MoECalculator-Setup-<version>.exe`** from the
 [**GitHub Releases**](https://github.com/drizzer14/moe-calculator/releases) page and run
 it (close the game first). It finds your World of Tanks folder, installs the mod into
-`mods\x.x.x.x\` (where x.x.x.x is your installed game version, e.g. 2.4.2.1), and adds its bundled dependencies — **OpenWG GameFace**,
+`mods\x.x.x.x\` (where x.x.x.x is your installed game version, e.g. 2.4.2.2), and adds its bundled dependencies — **OpenWG GameFace**,
 **Aslain ModMenu**, and **ModsList** — for any you don't already have. On each
 run it also checks GitHub and offers to fetch the newest
 installer, so a copy you keep around stays current.
@@ -302,7 +302,7 @@ Building, deploying, testing, and the repo layout are documented in
 
 | Вимога | Деталі |
 |--------|--------|
-| **Гра** | World of Tanks **2.4.2.1** (клієнт Wargaming EU / NA / Asia). Зібрано для цієї версії. |
+| **Гра** | World of Tanks **2.4.2.2** (клієнт Wargaming EU / NA / Asia). Зібрано для цієї версії. |
 | **Обов'язково** | **OpenWG GameFace** 1.2.2+ — встановіть першим, інакше віджет не з'явиться. З [wgmods.net](https://wgmods.net) або [gitlab.com/openwg/wot.gameface](https://gitlab.com/openwg/wot.gameface). |
 
 ## Завантаження та встановлення
@@ -311,7 +311,7 @@ Building, deploying, testing, and the repo layout are documented in
 **`MoECalculator-Setup-<version>.exe`** зі сторінки
 [**релізів на GitHub**](https://github.com/drizzer14/moe-calculator/releases) і запустіть
 (спершу закрийте гру). Він знаходить папку World of Tanks, встановлює мод у `mods\x.x.x.x\`
-(де x.x.x.x — встановлена версія гри, напр. 2.4.2.1) і додає вкладені залежності — **OpenWG GameFace**, **Aslain ModMenu** та **ModsList** — для
+(де x.x.x.x — встановлена версія гри, напр. 2.4.2.2) і додає вкладені залежності — **OpenWG GameFace**, **Aslain ModMenu** та **ModsList** — для
 тих, яких ще немає. Під час кожного запуску
 він також перевіряє GitHub і пропонує завантажити найновіший інсталятор, тож збережена копія
 залишається актуальною.
