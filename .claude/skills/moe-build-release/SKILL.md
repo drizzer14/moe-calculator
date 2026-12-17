@@ -99,18 +99,21 @@ before every release** (it is part of the gate, alongside `check_version.py`), a
 
 ## Release state
 
-**v12.1.0 is staged, not yet tagged or published** (local commit on top of the published
-v12.0.0; EU 2.4.2.2; bundled Aslain Mod Menu 2.1.06 -> 2.1.22 per the wgmods moderator; no
-code change; live confirm owed).
+Write this block from `gh release list` output, and rewrite it in the same commit right after `gh release create`.
 
-**v12.0.0 is the current published Latest** (published 2026-12-17; EU 2.4.2.2; major bump;
+**v12.1.0 is the current published Latest** (published 2026-12-17T20:39Z; EU 2.4.2.2;
+bundled Aslain Mod Menu 2.1.06 -> 2.1.22 per the wgmods.net moderator; no code change;
+released without a separate 12.1.0 live check by user decision, since the code equals the
+live-checked 12.0.0).
+
+**v12.0.0** is the previous release (published 2026-12-17; EU 2.4.2.2; major bump;
 vendors unchanged; zero engine-seam divergence in the static pass). Player docs say
 `mods\x.x.x.x\` (never a concrete version folder) per the wgmods.net moderation request;
 `build/check_version.py` guards it.
 
-**v11.0.0** is the previous release (published 2026-12-02; EU 2.4.2.1).
+**v11.0.0** is the one before (published 2026-12-02; EU 2.4.2.1).
 
-**v10.0.0** is the one before (published 2026-11-25; EU 2.4.2.0; bundled modmenu
+**v10.0.0** is the one before that (published 2026-11-25; EU 2.4.2.0; bundled modmenu
 2.1.04 -> 2.1.06).
 
 **v9.0.0** is the one before (published 2026-10-31). It retargets the mod to WoT client
