@@ -42,7 +42,7 @@ It uses the game's own mark art.
 ## Install with the installer (recommended)
 
 1. Close World of Tanks completely (exit the Game Center launcher too).
-2. Run **`MoECalculator-Setup-12.0.0.exe`**.
+2. Run **`MoECalculator-Setup-12.1.0.exe`**.
 3. Confirm your World of Tanks folder when the installer shows it — the folder that
    contains `version.xml`. The installer detects it automatically in most cases.
 4. If a newer version is available on GitHub, the installer offers to download and run the
@@ -71,14 +71,14 @@ installer. OpenWG GameFace and Aslain ModMenu stay in place for other mods that 
    e.g. 2.4.2.2. After a game update the version changes and you move the mod into the new
    version folder.
 
-3. Copy **`com.14th_ua.moe_calculator_12.0.0.wotmod`** into that folder.
+3. Copy **`com.14th_ua.moe_calculator_12.1.0.wotmod`** into that folder.
 4. Delete any older version of this mod from the same folder first.
 5. *(Optional)* Add **Aslain ModMenu** (`aslain.modmenu`) into the same folder to
    get the in-game settings panel. Without it the mod runs with both widgets enabled.
 6. Fully restart the game client: exit completely and relaunch.
 
 The `mods\x.x.x.x\` folder then holds the OpenWG GameFace `.wotmod`,
-`com.14th_ua.moe_calculator_12.0.0.wotmod`, and (optionally) the Aslain ModMenu `.wotmod`.
+`com.14th_ua.moe_calculator_12.1.0.wotmod`, and (optionally) the Aslain ModMenu `.wotmod`.
 
 ---
 
@@ -168,7 +168,7 @@ Changes apply immediately.
 ## Uninstalling
 
 Remove the mod through its Windows **Apps & features** entry, or delete
-`com.14th_ua.moe_calculator_12.0.0.wotmod` from `mods\x.x.x.x\`, then restart the client.
+`com.14th_ua.moe_calculator_12.1.0.wotmod` from `mods\x.x.x.x\`, then restart the client.
 
 ---
 

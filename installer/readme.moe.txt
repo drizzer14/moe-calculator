@@ -9,7 +9,7 @@ your World of Tanks folder and restart the game.
 WHAT'S IN THE BOX
     com.14th_ua.moe_calculator_{VERSION}.wotmod      the mod
     net.openwg.gameface_1.2.2.wotmod                 REQUIRED dependency
-    aslain.modmenu_2.1.06.wotmod                     optional (settings panel)
+    aslain.modmenu_2.1.22.wotmod                     optional (settings panel)
     me.poliroid.modslistapi_1.8.0.wotmod             optional (Modification list window)
 
 
